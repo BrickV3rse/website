@@ -1730,6 +1730,7 @@ const dataDetails = [
       dimensions: "",
       buildTime: ""
     },
+    model3d: "img/3d/moc-jurassic-park-5.glb",
     instructions: "img/instructions/Subway Logo Instructions - BrickV3rse.pdf",
   },
   {
