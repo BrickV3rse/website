@@ -1426,6 +1426,7 @@ const dataDetails = [
       buildTime: ""
     },
     video: "https://www.youtube.com/embed/lQYZP2nELco",
+    model3d: "img/3d/moc-marvel-7.glb",
   },
   {
     id: "moc-marvel-6",
