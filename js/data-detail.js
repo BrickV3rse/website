@@ -710,6 +710,7 @@ const dataDetails = [
       dimensions: "",
       buildTime: ""
     },
+    model3d: "img/3d/moc-marvel-37.glb",
   },
   {
     id: "moc-marvel-43",
