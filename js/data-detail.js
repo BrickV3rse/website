@@ -1615,6 +1615,7 @@ const dataDetails = [
       dimensions: "",
       buildTime: ""
     },
+    model3d: "img/3d/moc-jurassic-park-11.glb",
   },
   {
     id: "moc-jurassic-park-10",
